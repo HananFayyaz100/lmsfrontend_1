@@ -1,16 +1,8 @@
-# React + Vite
+Full Fledged MERN Stack Learning Management System 🚀 Project OverviewYeh ek mukammal MERN Stack application hai jo real-world industry standards ko madde-nazar rakhte hue banayi gayi hai. Iska maqsad aik aisa platform faraham karna hai jahan Admin, Instructors, aur Students aik hi jagah manage ho sakein.🛠️ Technologies UsedFrontend: React JS, React Router, Axios, aur Bootstrap.Backend: Node.js, Express.js.Database: MongoDB aur Mongoose.Security: JWT (JSON Web Token) Authentication, Bcrypt (Password Hashing), aur Dotenv (Environment Variables).🔑 Key Features & RolesSystem mein teen bunyadi roles implement kiye gaye hain:Admin: Users ko manage karna (View/Delete) aur courses ki nigrani karna.Instructor: New courses create karna, unhein edit ya delete karna, aur lessons upload karna.Student: Register/Login hona, courses browse karna aur un mein enroll hona.📂 Project StructureProject ko aik proper architecture ke mutabik organize kiya gaya hai:Backend: Models, Controllers, Routes, Middleware, aur Config.Frontend: Components, Pages, Services, aur Routes.⚙️ Installation & SetupRepository Clone Karein:Bashgit clone [Aapka-Repo-Link-Yahan-Dalein]<img width="1348" height="644" alt="lmsfrontend_1" src="https://github.com/user-attachments/assets/7e213fce-cb4a-4f84-8888-0c8e9954dce3" />
+<img width="1350" height="652" alt="lmsfrontend_2" src="https://github.com/user-attachments/assets/50591d51-c435-4519-97c4-e06c848993d6" />
+<img width="1333" height="629" alt="lmsfrontend_3" src="https://github.com/user-attachments/assets/dd56a794-f1fe-4a50-bd98-2ebd8942fbc7" />
+<img width="1246" height="281" alt="lmsfront_4" src="https://github.com/user-attachments/assets/905cff2b-f173-46a3-b3f4-0a9c8bed5bf1" />
+<img width="1160" height="518" alt="lmsfrontend_5" src="https://github.com/user-attachments/assets/5a108ae5-fb52-4f6d-bcca-123a0bf311ac" />
+<img width="1169" height="278" alt="lmsfrontend_6" src="https://github.com/user-attachments/assets/1965c03d-684f-431d-91f7-df45a225f4fa" />
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Dependencies Install Karein:cd backend && npm installcd ../frontend && npm installEnvironment Variables (.env) Setup Karein:Backend folder mein .env file banayein aur usmein MONGO_URI aur JWT_SECRET add karein.Application Run Karein:Backend: npm startFrontend: npm start
